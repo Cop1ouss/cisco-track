@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="120" alt="repo icon"></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img alt="cisco-track banner" src="assets/banner-light.svg" width="100%">
